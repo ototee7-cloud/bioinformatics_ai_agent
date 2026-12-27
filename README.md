@@ -47,7 +47,7 @@ The UI calls small domain functions rather than embedding analysis in Streamlit.
 Python 3.10 or newer is recommended.
 
 ```powershell
-cd C:\Users\otote\OneDrive\Documents\Biojava\bioinformatics_ai_agent
+cd bioinformatics_ai_agent
 python -m venv .venv
 \.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -122,7 +122,7 @@ Open the local URL shown in the terminal.
 ## Linux/WSL launch commands
 
 ```bash
-cd /mnt/c/Users/otote/OneDrive/Documents/Biojava/bioinformatics_ai_agent
+cd bioinformatics_ai_agent
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
