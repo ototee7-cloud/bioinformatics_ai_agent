@@ -24,6 +24,24 @@ tests/                 Focused unit tests
 
 The UI calls small domain functions rather than embedding analysis in Streamlit. This makes the logic testable and easy to reuse in notebooks or APIs.
 
+## Application Screenshots
+
+### Homepage
+
+![Bioinformatics AI Agent homepage](screenshots/homepage.png)
+
+### Sequence Analysis
+
+![DNA sequence statistics and GC content](screenshots/sequence_analysis.png)
+
+### Alignment
+
+![Pairwise alignment interface](screenshots/alignment.png)
+
+### AI Assistant
+
+![AI Assistant Ollama response](screenshots/ai_assistant.png)
+
 ## Installation
 
 Python 3.10 or newer is recommended.
